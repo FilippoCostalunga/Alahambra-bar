@@ -1,0 +1,413 @@
+@charset "UTF-8";
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --yellow: #ECC080;
+    --red: #43161E;
+    --hover-yellow: #dbb171;
+    --section-yellow: #f1e5cc;
+}
+
+.yellow {
+    color: #ECC080;
+}
+
+.white {
+    color: whitesmoke;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    background-color: var(--section-yellow);
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5em 3em;
+    color: #43161E;
+}
+
+header h1 {
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+header nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 2em;
+}
+
+header nav ul li {
+    list-style: none;
+}
+
+header a {
+    text-decoration: none;
+    color: #43161E;
+}
+
+.booking-btn {
+    border: solid 1px;
+    padding: 0.5em 1em;
+    transition: 0.3s ease;
+}
+
+.booking-btn:hover {
+    background-color: var(--hover-yellow);
+}
+
+header > nav > ul > li > a {
+        border: solid 1px transparent;
+        padding: 0.1em;
+        border-radius: 5px;
+    }
+
+header > nav > ul > li > a:hover {
+    border: solid 1px;
+    padding: 0.1em; 
+    border-radius: 5px;
+    }
+
+.hero {
+    min-height: 100vh;
+    background-image: url(images/hero.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2.5em;
+    color: #e2caa5;
+    padding: 5em;
+
+}
+
+.first-hero {
+    letter-spacing: 0.08em;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.first-hero::before {
+    content: "";
+    width: 26px;
+    height: 1px;
+    flex-shrink: 0;
+    background-color: var(--yellow);
+}
+
+.hero h1 {
+    font-size: 4em;
+    font-family: "Bodoni Moda", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1;
+}
+
+.cocktail-btn {
+    background-color: var(--yellow);
+    width: fit-content;
+    padding: 0.8em;
+    text-decoration: none;
+    color: var(--red);
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.cocktail-btn:hover {
+    background-color: #92764b;
+}
+
+/*---------------------------------------------------*/
+/*---------------------------------------------------*/
+
+.cocktails {
+    background-color: var(--section-yellow);
+    padding: 3em;
+    color: var(--red);
+}
+
+.cocktails img {
+    border-radius: 5px;
+}
+
+.cocktails_list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1em;
+    scrollbar-width: none;
+}
+
+.cocktails_list h2, .cocktails_titles h1 {
+    font-family: "Bodoni Moda", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.cocktails_titles {
+    padding: 2.5em 0em 1em 0em;
+}
+
+.cocktails_titles div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.cocktails_titles h1 {
+    font-size: 3em;
+}
+
+.cocktails_titles > div > p {
+    align-self: center;
+    max-width: 25ch;
+    font-size: 0.7em;
+    text-align: left;
+}
+
+.granada, .jardim, .lua {
+    min-width: 0;
+}
+
+.granada > p , .jardim > p , .lua > p {
+    font-size: 0.8em;
+    margin: 1em 0em;
+}
+.granada_title , .jardim_title , .lua_title {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.granada_title p , .jardim_title p , .lua_title p {
+    font-weight: 700;
+    font-size: 0.8em;
+}
+
+.cocktails_btn {
+    display: none;
+}
+
+/*---------------------------------------------------*/
+/*---------------------------------------------------*/
+
+.the-bar {
+    background-color: var(--red);
+    padding: 3em;
+    color: var(--yellow);
+}
+
+.the-bar_titles {
+    margin: 1.5em 0em;
+}
+
+.the-bar_titles > p {
+    font-style: italic;
+    font-size: 0.8em;
+}
+
+.the-bar_titles div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.the-bar_titles div > p {
+    font-size: 0.7em;
+    width: 30ch;
+}
+
+.the-bar_titles h1 {
+    color: white;
+    font-family: "Bodoni Moda", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.the-bar img {
+    border-radius: 5px;
+    border: solid 1px var(--yellow);
+    padding: 0.2em;
+}
+
+.the-bar_pc {
+    display: none;
+}
+
+.the-bar_mobile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+.the-bar_mobile .s2 {
+    max-height: 200px;
+}
+
+/*---------------------------------------------------*/
+/*---------------------------------------------------*/
+
+@media (max-width: 450px) {
+    .hero {
+        padding: 2.5em;
+    }
+}
+
+@media (max-width: 500px) {
+    .the-bar_titles div {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5em;
+    }
+
+    .the-bar_titles div h1 {
+        align-self: flex-start;
+    }
+
+    .the-bar_titles div p {
+        align-self: flex-end;
+    }
+
+    .cocktails_titles div {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5em;
+    }
+
+    .cocktails_titles div h1 {
+        align-self: flex-start;
+    }
+
+    .cocktails_titles div p {
+        align-self: flex-end;
+    }
+}
+
+@media (min-width: 501px) {
+    .the-bar_pc {
+        display: block;
+    }
+    
+    .the-bar_mobile {
+        display: none;
+    }
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-wrap: wrap;
+        gap: 1em;
+    }
+
+    header h1 {
+        width: 100%;
+        text-align: center;
+        padding: 0.1em;
+    }
+    
+    header nav {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    header > nav > ul > li > a {
+        border: solid 1px;
+        padding: 0.1em;
+        border-radius: 5px;
+    }
+
+    .booking-btn {
+        margin: auto;
+    }
+}
+
+@media (max-width: 750px) {
+
+    header {
+        padding: 0.5em 1em;
+    }
+
+    header nav ul {
+        gap: 1em;
+    }
+
+    .cocktails_list {
+        display: flex;
+        flex-direction: row;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+    }
+
+    .granada, .jardim, .lua {
+    min-width: 100%;
+    scroll-snap-align: start;
+    }
+
+    .cocktails_container {
+        position: relative;
+        max-width: 411px;
+        margin: auto;
+    }
+    
+    .cocktails_btn {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: absolute;
+        width: 100%;
+        top: 0;
+        aspect-ratio: 411 / 300;
+        pointer-events: none;
+    }
+
+    .cocktails_btn button {
+        pointer-events: auto;
+        background: none;
+        border: none;
+        font-size: 1.5em;
+        cursor: pointer;
+    }
+
+    .cocktails_btn-prev {
+        transform: translateX(-200%);
+    }
+
+    .cocktails_btn-prev:hover {
+        color: #99283c;
+    }
+    .cocktails_btn-next {
+        transform: translateX(200%);
+    }
+
+    .cocktails_btn-next:hover {
+        color: #99283c;
+    }
+}
